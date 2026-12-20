@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/((?!pandora/gettoken|spotify/gettoken).*)",
-      "destination": "https://1lucas1apk.fun",
+      "destination": "https://1lucas1apk.com.br",
       "permanent": false
     }
   ],
